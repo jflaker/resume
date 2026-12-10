@@ -54,10 +54,12 @@
   }
 })();
 
-// Uptime: years in IT since 1990, kept current automatically
+// Years in IT since 1990, kept current automatically (screen terminal Uptime row
+// and the print-only note after Experience). The HTML keeps 36 as the no-JS fallback.
 (function () {
-  var el = document.getElementById('uptime');
-  if (el) { el.textContent = (new Date().getFullYear() - 1990) + ' years'; }
+  var yrs = String(new Date().getFullYear() - 1990);
+  var els = document.querySelectorAll('[data-years]');
+  Array.prototype.forEach.call(els, function (el) { el.textContent = yrs; });
 })();
 
 // Old-school hit counter (counts once per browser session)

@@ -59,3 +59,25 @@
   var el = document.getElementById('uptime');
   if (el) { el.textContent = (new Date().getFullYear() - 1990) + ' years'; }
 })();
+
+// Old-school hit counter (counts once per browser session)
+(function () {
+  var el = document.getElementById('hit-count');
+  if (!el || !window.fetch) return;
+  var base = 'https://abacus.jasoncameron.dev/';
+  var counted = false;
+  try { counted = sessionStorage.getItem('hitCounted') === '1'; } catch (e) {}
+  var url = base + (counted ? 'get' : 'hit') + '/jflaker-resume/visits';
+  function render(n) {
+    var digits = String(n).padStart(6, '0');
+    el.innerHTML = digits.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
+    el.setAttribute('aria-label', 'visitor number ' + n);
+  }
+  render(0);
+  fetch(url).then(function (r) { return r.json(); }).then(function (d) {
+    if (typeof d.value === 'number' && d.value >= 0) {
+      render(d.value);
+      try { sessionStorage.setItem('hitCounted', '1'); } catch (e) {}
+    }
+  }).catch(function () {});
+})();

@@ -70,8 +70,7 @@
   var url = base + (counted ? 'get' : 'hit') + '/jflaker-resume/visits';
   function render(n) {
     var digits = String(n).padStart(6, '0');
-    el.innerHTML = digits.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
-    el.setAttribute('aria-label', 'visitor number ' + n);
+    el.textContent = digits;
   }
   render(0);
   fetch(url).then(function (r) { return r.json(); }).then(function (d) {

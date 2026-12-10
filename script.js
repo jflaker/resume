@@ -53,3 +53,9 @@
     setTimeout(start, 350);
   }
 })();
+
+// Uptime: years in IT since 1990, kept current automatically
+(function () {
+  var el = document.getElementById('uptime');
+  if (el) { el.textContent = (new Date().getFullYear() - 1990) + ' years'; }
+})();

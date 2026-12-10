@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeffrey Flaker | Senior IT Support Engineer</title>
+  <meta name="description" content="Jeffrey Flaker, Senior IT Support Engineer. Desktop and endpoint support, SCCM, Active Directory, Microsoft 365, ServiceNow, PowerShell, and IBM i / RPG.">
+  <meta name="author" content="Jeffrey Flaker">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/geist-mono.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('jf-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Jeffrey Flaker, back to top">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="brand-name">jflaker</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#summary">Summary</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost theme-toggle" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button type="button" class="btn btn-primary" id="print-btn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></svg>
+          <span>Download PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to NWA on-site / hybrid and US remote roles</p>
+          <h1 id="hero-name">Jeffrey Flaker</h1>
+          <p class="hero-title">Senior IT Support Engineer</p>
+          <p class="hero-sub">Desktop &amp; Endpoint Support <span aria-hidden="true">·</span> Enterprise Deployments</p>
+          <ul class="contact-list" aria-label="Contact">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Fayetteville, Arkansas
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:jflaker@gmail.com">jflaker@gmail.com</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.9 5 4.9 4.9 0 0 0 19.8 1S18.7.6 16 2.5a13.4 13.4 0 0 0-7 0C6.3.6 5.2 1 5.2 1A4.9 4.9 0 0 0 5.1 5a5.2 5.2 0 0 0-1.4 3.7c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
+              <a href="https://github.com/jflaker">github.com/jflaker</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="terminal" aria-label="PowerShell-style profile summary">
+          <div class="terminal-bar">
+            <span class="tb tb-r"></span><span class="tb tb-y"></span><span class="tb tb-g"></span>
+            <span class="terminal-title">pwsh</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">PS&gt;</span> <span class="t-cmd" id="typed">Get-Engineer -Name "Jeffrey Flaker"</span><span class="caret" id="caret" aria-hidden="true"></span>
+<span class="t-out" id="term-output"><span class="t-row"><span class="t-key">Name</span><span class="t-val">: Jeffrey Flaker</span></span><span class="t-row"><span class="t-key">Title</span><span class="t-val">: Senior IT Support Engineer</span></span><span class="t-row"><span class="t-key">Since</span><span class="t-val">: 1990 <span class="t-dim">(30+ years in IT)</span></span></span><span class="t-row"><span class="t-key">Focus</span><span class="t-val">: Endpoint, SCCM, Active Directory, M365, ServiceNow</span></span><span class="t-row"><span class="t-key">Automation</span><span class="t-val">: PowerShell, Python, SQL</span></span><span class="t-row"><span class="t-key">Roots</span><span class="t-val">: IBM i / RPG</span></span><span class="t-row"><span class="t-key">Location</span><span class="t-val">: Fayetteville, Arkansas</span></span><span class="t-row"><span class="t-key">Status</span><span class="t-val">: <span class="t-ok">Open to opportunities</span></span></span></span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <div class="container layout">
+      <!-- ================= SUMMARY ================= -->
+      <section class="section" id="summary" aria-labelledby="summary-h">
+        <h2 id="summary-h"><span class="h-num">01</span> Professional Summary</h2>
+        <p class="summary-text">IT support professional with 30+ years across enterprise help desk operations, desktop and endpoint support, Windows Server and network administration, and large-scale hardware deployments. Led a clinical software rollout to 3,800+ systems and a 1,500+ network printer deployment across a multi-site medical system, deployed 730+ workstations in a single enterprise engagement, and supported 585+ retail locations across Windows POS, IBM i, and networking infrastructure. Repeatedly trusted as the sole or primary IT resource, owning infrastructure, end-user support, and development simultaneously. Reads, writes, and troubleshoots code (PowerShell, Python, SQL, RPG, CLP), resolving complex issues at the desk that would otherwise require developer escalation.</p>
+
+        <ul class="stats" aria-label="Highlights">
+          <li><strong>30+</strong><span>years in IT</span></li>
+          <li><strong>3,800+</strong><span>systems in clinical software rollout</span></li>
+          <li><strong>1,500+</strong><span>network printers deployed</span></li>
+          <li><strong>730+</strong><span>new systems deployed</span></li>
+          <li><strong>585+</strong><span>retail stores supported</span></li>
+        </ul>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section class="section" id="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h"><span class="h-num">02</span> Technical Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Support &amp; ITSM</h3>
+            <ul class="chips">
+              <li>ServiceNow</li><li>SCCM (Microsoft Endpoint Configuration Manager)</li><li>Incident and request management</li><li>SLA adherence</li><li>Remote support tools</li><li>Knowledge base documentation</li><li>End-user training</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Systems &amp; Directory</h3>
+            <ul class="chips">
+              <li>Active Directory (account administration, password resets, unlocks)</li><li>Microsoft 365</li><li>Outlook</li><li>Exchange</li><li>Windows 10/11 and all prior versions</li><li>Windows Server (all versions)</li><li>Linux</li><li>Unix/PASE</li><li>macOS</li><li>iOS/Android</li><li>VPN and remote access</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming &amp; Platforms</h3>
+            <ul class="chips">
+              <li>PowerShell</li><li>Python</li><li>SQL</li><li>RPG</li><li>RPG-ILE</li><li>SQLRPG</li><li>CLP</li><li>CLLE</li><li>HTML</li><li>JavaScript</li><li>IBM i (AS/400, iSeries, System i)</li><li>OS/400</li><li>DB2</li><li>RDi</li><li>PDM</li><li>BRMS</li><li>Robot Schedule</li><li>Aldon change management</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Networking &amp; Hardware</h3>
+            <ul class="chips">
+              <li>TCP/IP</li><li>SMTP</li><li>EDI</li><li>Apache Web Server</li><li>LPAR</li><li>Structured cabling</li><li>Network printer deployment</li><li>PC build and repair</li><li>Laptop board-level repair</li><li>Printer and copier repair</li><li>POS systems</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="competencies">
+          <h3>Core Competencies</h3>
+          <p>Tier I / Tier II / Tier III Technical Support · Enterprise Help Desk Operations · Desktop and Endpoint Support · Active Directory Administration · Microsoft 365 and Exchange · Incident and Request Management · ServiceNow Ticketing · SLA Adherence · SCCM Imaging and Software Deployment · Large-Scale Hardware Rollouts · Windows Server Administration · Network Troubleshooting · PowerShell Automation and Scripting · Remote and On-Site Support · HIPAA Compliance · End-User Training and Documentation · Escalation and Vendor Coordination</p>
+        </div>
+      </section>
+
+      <!-- ================= EXPERIENCE ================= -->
+      <section class="section" id="experience" aria-labelledby="experience-h">
+        <h2 id="experience-h"><span class="h-num">03</span> Professional Experience</h2>
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">PC Technician I</h3>
+              <p class="job-meta"><span class="job-org">Washington Regional Medical System</span> <span class="job-dates">09/2025 – 05/2026</span></p>
+            </div>
+            <ul>
+              <li>Led enterprise-wide deployment of new clinical software to 3,800+ systems, completing the rollout phase in approximately 10 weeks, followed by a dedicated support and stabilization period.</li>
+              <li>Drove a high-volume rollout of 1,500+ network printers across all facilities, prioritizing highest-traffic locations first; scope included network configuration, driver deployment, and end-user training at scale.</li>
+              <li>Delivered Tier I and Tier II technical support to clinical and administrative staff at all levels across a large, multi-site medical organization.</li>
+              <li>Maintained HIPAA compliance in all aspects of work; cleared to operate within patient rooms and active procedure areas including the OR.</li>
+              <li>Applied programming and scripting background to diagnose and resolve complex issues that would otherwise require developer escalation.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Parts Delivery Specialist</h3>
+              <p class="job-meta"><span class="job-org">O'Reilly Auto Parts</span> <span class="job-dates">08/2022 – 09/2025</span></p>
+            </div>
+            <ul>
+              <li>Delivered parts to commercial accounts and retail customers with a consistent record of accuracy and on-time service.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">End User Desktop Support Consultant</h3>
+              <p class="job-meta"><span class="job-org">GDH Consulting – Tyson Foods <span class="tag">Contract</span></span> <span class="job-dates">11/2020 – 06/2022</span></p>
+            </div>
+            <ul>
+              <li>Served on a large enterprise help desk supporting a global Tyson Foods environment, handling overflow volume with primary focus on domestic users.</li>
+              <li>Acted as primary point of contact for hardware, software, and connectivity issues across a large enterprise user base.</li>
+              <li>Automated repetitive support tasks using PowerShell, including Active Directory password resets and account unlocks.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">End User Desktop Support Consultant</h3>
+              <p class="job-meta"><span class="job-org">Genpact <span class="tag">Contract</span></span> <span class="job-dates">11/2019 – 04/2020</span></p>
+            </div>
+            <ul>
+              <li>Deployed 730+ new systems to end users with minimal disruption to daily operations.</li>
+              <li>Provided remote and on-site support across Microsoft 365, Outlook, and Windows environments; transitioned to fully remote operations at the onset of COVID-19.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">EMT / De Facto IT Support</h3>
+              <p class="job-meta"><span class="job-org">A&amp;M Medical Services</span> <span class="job-dates">02/2017 – 07/2019</span></p>
+            </div>
+            <ul>
+              <li>Served as the organization's primary IT resource, troubleshooting hardware, software, and connectivity issues across the office in addition to primary duties.</li>
+              <li>Performed BLS emergency and routine patient transport as a certified EMT.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Computer Operator</h3>
+              <p class="job-meta"><span class="job-org">Vitamin Shoppe</span> <span class="job-dates">10/2015 – 06/2016</span></p>
+            </div>
+            <ul>
+              <li>Ensured continuous operation of critical business systems; performed backups, monitored job queues, and resolved hardware and software issues.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Programmer / Systems Analyst</h3>
+              <p class="job-meta"><span class="job-org">IT Consulting – Toys R Us, Ashley Stewart <span class="tag">Contract</span></span> <span class="job-dates">2013 – 2014</span></p>
+            </div>
+            <ul>
+              <li>Delivered short-term programming engagements (CL, CLLE, RPGLE, SQLRPGLE) including POS pricing updates, system lockout procedures, and spool file automation; performed code review and unit testing of offshore-developed programs.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Senior Programmer / Analyst</h3>
+              <p class="job-meta"><span class="job-org">Vitamin Shoppe</span> <span class="job-dates">09/2007 – 01/2012</span></p>
+            </div>
+            <ul>
+              <li>Developed application and systems software on IBM i using RPG, RPGLE, SQLRPGLE, CLP, and embedded SQL.</li>
+              <li>Built CGI web programs and deployed an Apache web server on IBM i to surface real-time Merchandise Management and enterprise data through a browser interface.</li>
+              <li>Implemented and administered the Aldon Change Management system; automated administrative tasks on Windows Servers, reducing manual operator workload.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Senior Support &amp; Networking Administrator</h3>
+              <p class="job-meta"><span class="job-org">Applegate Farms</span> <span class="job-dates">09/2006 – 09/2007</span></p>
+            </div>
+            <ul>
+              <li>Managed end-user desktops, Windows Servers, networking, and IBM i (AS/400) systems enterprise-wide.</li>
+              <li>Reduced enterprise email spam by 98% through targeted infrastructure improvements; maintained disaster recovery via Tivoli Backup, media rotation, and off-site storage.</li>
+            </ul>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3 class="job-title">Senior Programmer / Analyst</h3>
+              <p class="job-meta"><span class="job-org">Linens 'N Things</span> <span class="job-dates">12/1999 – 09/2006</span></p>
+            </div>
+            <ul>
+              <li>Supported 585+ retail stores across Windows POS, IBM i, and networking infrastructure, spanning approximately 2,700 Windows systems.</li>
+              <li>Designed and built FTP-based automation to exchange sales and POS data between IBM i (AS/400) and Windows servers across the entire store chain.</li>
+              <li>Implemented EDI automation, Sarbanes-Oxley compliance controls, intersystem communications, and time-and-attendance data flows (Kronos to HR and payroll).</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="earlier-note">IT career began in 1990.</p>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section class="section" id="projects" aria-labelledby="projects-h">
+        <h2 id="projects-h"><span class="h-num">04</span> Projects on GitHub</h2>
+        <p class="section-lead">Scripts, runbooks, and small tools in my portfolio repository, <a class="portfolio-link" href="https://github.com/jflaker/WorkStuff">github.com/jflaker/WorkStuff</a>. Everything there is sanitized: no employer data, and names, servers, and accounts are placeholders.</p>
+        <ul class="projects">
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/ActiveDirectory">
+            <span class="card-path">WorkStuff / <strong>ActiveDirectory</strong></span>
+            <span class="card-desc">Last-logon and stale-object reports, locked and disabled accounts, password reset and unlock.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/Endpoint">
+            <span class="card-path">WorkStuff / <strong>Endpoint</strong></span>
+            <span class="card-desc">Event-log triage, startup troubleshooting, Windows Update and winget, computer naming.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/Utilities">
+            <span class="card-path">WorkStuff / <strong>Utilities</strong></span>
+            <span class="card-desc">Drive mapping, file sorting, and small helper and builder tools.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/ServiceNow">
+            <span class="card-path">WorkStuff / <strong>ServiceNow</strong></span>
+            <span class="card-desc">Service desk runbooks, ticket templates, and ticket-writing standards.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/Linux">
+            <span class="card-path">WorkStuff / <strong>Linux</strong></span>
+            <span class="card-desc">Offline password clear with <code>chntpw</code>, a crontab builder page, and a systemd timer builder.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/M365">
+            <span class="card-path">WorkStuff / <strong>M365</strong></span>
+            <span class="card-desc">Read-only Microsoft 365 reports through Graph and Exchange Online PowerShell.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/SCCM">
+            <span class="card-path">WorkStuff / <strong>SCCM</strong></span>
+            <span class="card-desc">Configuration Manager reports and client health scripts.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/IBMi">
+            <span class="card-path">WorkStuff / <strong>IBMi</strong></span>
+            <span class="card-desc">RPGLE, CL, and SQL samples.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/SecretSantaWeb">
+            <span class="card-path">WorkStuff / <strong>SecretSantaWeb</strong></span>
+            <span class="card-desc">A Secret Santa draw in one HTML file.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+          <li class="card"><a class="card-link" href="https://github.com/jflaker/WorkStuff/tree/main/DisplayBoard">
+            <span class="card-path">WorkStuff / <strong>DisplayBoard</strong></span>
+            <span class="card-desc">A lobby slideshow that mirrors a file share.</span>
+            <span class="card-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </section>
+
+      <!-- ================= EDUCATION ================= -->
+      <section class="section" id="education" aria-labelledby="education-h">
+        <h2 id="education-h"><span class="h-num">05</span> Education</h2>
+        <ul class="edu">
+          <li><strong>DeVry Institute of Technology</strong> <span>Coursework in Computer Information Systems</span></li>
+          <li><strong>University of Phoenix Online</strong> <span>Coursework in Information Technology</span></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Jeffrey Flaker</strong> · Senior IT Support Engineer · Fayetteville, Arkansas</p>
+      <p class="footer-links">
+        <a href="mailto:jflaker@gmail.com">jflaker@gmail.com</a>
+        <a href="https://github.com/jflaker">github.com/jflaker</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -53,7 +53,7 @@ python3 -m http.server 8000
 
 ## Visitor counter
 
-The footer's retro odometer uses the free [Abacus](https://abacus.jasoncameron.dev/) counter API (key `jflaker-resume/visits`). It sets no cookies and loads no ads. It's the page's only outside request, and like any web service it sees each visitor's IP address. Each browser counts once per session. If the service is down, the counter shows zeros and nothing else is affected. To remove it, delete the `hit-counter` paragraph in `index.html` and the counter block at the end of `script.js`.
+The terminal's retro Visitors odometer uses the free [Abacus](https://abacus.jasoncameron.dev/) counter API (key `jflaker-resume/visits`). It sets no cookies and loads no ads. It's the page's only outside request, and like any web service it sees each visitor's IP address. Each browser counts once per session. If the service is down, the counter shows zeros and nothing else is affected. To remove it, delete the Visitors row (`id="hit-count"`) in `index.html` and the counter block at the end of `script.js`.
 
 ## Content notes
 

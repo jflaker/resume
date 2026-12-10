@@ -365,7 +365,8 @@ h3 { margin: 0; font-size: 1.05rem; font-weight: 650; }
 .footer-links a { color: var(--text-2); }
 .hit-counter { display: flex; align-items: center; gap: .5rem; flex-basis: 100%; justify-content: center; margin-top: .6rem !important; font-size: .85rem; }
 .odometer { display: inline-flex; gap: 2px; padding: 3px; background: #111; border: 2px outset #777; border-radius: 3px; }
-.odometer span { display: inline-block; min-width: 1.05em; padding: 1px 2px; text-align: center; font-family: "Geist Mono", ui-monospace, monospace; font-weight: 700; font-size: 1rem; color: #39ff14; background: linear-gradient(#000 0%, #1c1c1c 50%, #000 100%); text-shadow: 0 0 4px rgba(57,255,20,.75); border-radius: 2px; }
+.odometer { vertical-align: middle; }
+.odometer span { display: inline-block; min-width: 1.05em; padding: 0 2px; text-align: center; font-family: "Geist Mono", ui-monospace, monospace; font-weight: 700; font-size: .95em; line-height: 1.35; color: #39ff14; background: linear-gradient(#000 0%, #1c1c1c 50%, #000 100%); text-shadow: 0 0 4px rgba(57,255,20,.75); border-radius: 2px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {

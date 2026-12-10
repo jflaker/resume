@@ -51,6 +51,10 @@ python3 -m http.server 8000
 2. Preview locally: `python3 -m http.server 8000`, then open http://localhost:8000/.
 3. Commit and push to `main`; GitHub Pages redeploys in a minute or two.
 
+## Visitor counter
+
+The footer's retro odometer uses the free [Abacus](https://abacus.jasoncameron.dev/) counter API (key `jflaker-resume/visits`). It sets no cookies and loads no ads. It's the page's only outside request, and like any web service it sees each visitor's IP address. Each browser counts once per session. If the service is down, the counter shows zeros and nothing else is affected. To remove it, delete the `hit-counter` paragraph in `index.html` and the counter block at the end of `script.js`.
+
 ## Content notes
 
 - Source: Jeffrey's resume `Jeff_Flaker_Resume_2Page.pdf` (Sep 16 2026 version), plus the
